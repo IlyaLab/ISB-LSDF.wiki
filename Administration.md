@@ -1,5 +1,4 @@
 <a id="admin"></a>
-# Admin Setup
 
 There are a few things that need to be setup now in the admin area. These are administrative actions that do not have non-admin workflows at the moment.
 

@@ -93,6 +93,25 @@ Name | Description
 `PROCESSING_JENKINS_PASSWORD` | Password for Jenkins user used for triggering processing user data
 `NIH_AUTH_ON` | Flag to enable/disable NIH authentication
 
+### Usage Variables
+`CLOUD_COHORT_TABLE` | ????
+`SITE_GOOGLE_TAG_MANAGER_ID` | The google tag manager id that is used to monitor the usage of the site
+`ENFORCE_USER_STORAGE_SIZE` | Boolean to indicate whether to restrict the amount of data uploaded by each user
+`USER_STORAGE_LIMIT_BYTES` | If user upload restrictions are enabled then this indicates the default allotment of space for each user
+`FORCE_SINGLE_GOOGLE_ACCOUNT` | If True all users will upload to a single google project specified in the .env file
+
+### Basespace Integration
+`BASESPACE_APP_ID` | ID of the basespace app that integrates with this site
+`BASESPACE_APP_SECRET` | the basespace app secret
+`BASESPACE_API_URL` | the url to the basespace api
+`BASESPACE_API_DOMAIN` | the url domain of the basespace api
+`BASESPACE_AUTH_URL` | the url of the basespace authentication to request an authentication token
+`BASESPACE_REDIRECT_URL` | the url to confirm finish of the data import
+
+### Email Variables
+`DEFAULT_FROM_EMAIL` | email from which support requests will be sent from
+`HELP_EMAIL` | the email that support requests will be sent to
+
 The `sample.env` file can be used for default development settings. In our `.env` file for our staging server, **we added all of the above variables**.
 
 ### Adding Environment Variables

@@ -1,5 +1,4 @@
 <a id="jenkins"></a>
-### Jenkins
 
 Jenkins is used to run the User Data processing. The project configuration is fairly simple and should be fairly straightforward.
 

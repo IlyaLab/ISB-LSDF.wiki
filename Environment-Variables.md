@@ -8,8 +8,8 @@ Added environment variables that go in the `.env` file
 
 Name | Description
 --- | ---
-`DEBUG` | Turn on DEBUG for Django
 `ALLOWED_HOST` | Allowed URL that can be used to access the site (only works if DEBUG is not turned on)
+`DEBUG` | Turn on DEBUG for Django
 `GCLOUD_PROJECT_NAME` | Name of the Google Cloud Project. Also used for Big Query project name
 `REQUEST_PROJECT_EMAIL` | Email to send to when a user requests a Google Porject
 `USE_CLOUD_STORAGE` | Boolean flag as to whether or not to use cloud storage

@@ -36,6 +36,7 @@ Variable | Description
 ---: | ---
 `MYSQL_ROOT_PASSWORD` | Root Password. Used during setup of system in scripts
 `GCLOUD_PROJECT_ID` | Project ID as defined by Google Cloud. Used during both setup and run of the system
+`GCLOUD_PROJECT_NAME` | Name of the Google Cloud Project. Also used for Big Query project name
 `DJANGO_SECRET_KEY` | A secret key for Django to use. Used while running
 `BASE_URL` | Base URL for the system
 `API_URL` | API URL for the system
@@ -43,9 +44,11 @@ Variable | Description
 `DATABASE_NAME` | Name of the database to store data
 `DATABASE_USER` | User to use to login to the database
 `DATABASE_PASSWORD` | Database user's password
+`SUPERUSER_USERNAME` | Name of the superuser, which is used to access the admin page
 `SUPERUSER_PASSWORD` | Default password for the superuser. Only used for setup
 `GOOGLE_CLIENT_ID` | Google Cloud Credentials Client ID
 `GOOGLE_CLIENT_SECRET` | Google Cloud Credentials Client Secret
+
 
 ### Deployed Environment Variables
 
@@ -61,6 +64,8 @@ Variable | Description
 Variable | Description | Default
 ---: | --- | ---
 `BIGQUERY_PROJECT_ID` | Project ID for the Google Big Query data | `GCLOUD_PROJECT_ID`
+`BIGQUERY_DATASET` | The Dataset for the open tcga data on big query
+`BIGQUERY_PROJECT_NAME` | The Project name for the BigQuery project
 `BASE_URL` | Base URL for the cloud project. | http://isb-cgc.appspot.com/
 `API_URL` | API URL for the cloud project. | https://api-dot-isb-cgc.appspot.com/
 `COHORT_DATASET_ID` | BigQuery dataset for storing cohorts | cohort_dataset
@@ -71,18 +76,12 @@ Variable | Description | Default
 `DATABASE_PORT` | Port on the `DATABASE_HOST` to connect to | 3306
 
 ### Production Environment Variables
-<a id="env"></a>
-# Environment Variables
-
-### Env File
-
-Added environment variables that go in the `.env` file
 
 Name | Description
 --- | ---
 `ALLOWED_HOST` | Allowed URL that can be used to access the site (only works if DEBUG is not turned on)
 `DEBUG` | Turn on DEBUG for Django
-`GCLOUD_PROJECT_NAME` | Name of the Google Cloud Project. Also used for Big Query project name
+
 `REQUEST_PROJECT_EMAIL` | Email to send to when a user requests a Google Porject
 `USE_CLOUD_STORAGE` | Boolean flag as to whether or not to use cloud storage
 `GOOGLE_STORAGE_BUCKET` | Bucket to use by default when uploading things to storage
